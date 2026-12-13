@@ -61,3 +61,15 @@ Append-only. Newest entry at the bottom.
   - open huuan26/polars-anta#75 feat(covariance): add Ledoit-Wolf QIS analytical nonlinear shrinkage
   - open x402-foundation/x402#4328 fix(go): canonicalize SIWX configured origin
 - prev_sha256: `8dc9845d4e617e6aa4a78da897cf10565c07878acb7e18a5d0b0adc076413101`
+## 2026-12-13
+
+- Forward test (ETH 24h-drop, paper, start $74.69): equity **$64.52**, 8 closed trades, 1 win(s), position flat.
+  - last exit 2026-11-16T14:21: 1830.82 -> 1803.91, PnL $-1.0892
+- Upstream PRs (author rytjy): 18 total, 10 merged, 4 open.
+  - merged huuan26/polars-anta#36 feat(volatility): add Rogers-Satchell and Yang-Zhang OHLC estimators
+  - merged huuan26/polars-anta#34 fix(stats): add bias parameter to skewness() and kurtosis()
+  - merged wilsonfreitas/awesome-quant#824 Add backtest-audit-kit to Trading & Backtesting
+  - open Heliobond/contracts#1080 test(registry): assert __constructor post-conditions (#947)
+  - open x402-foundation/x402#4328 fix(go): canonicalize SIWX configured origin
+  - open x402-foundation/x402#4325 fix(python): canonicalize SIWX configured origin
+- prev_sha256: `4c90ec3a19efc5ff84abc3252ce9912d42690a4005c408783710c562b29e34fb`
